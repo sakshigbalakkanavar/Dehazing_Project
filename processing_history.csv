@@ -1,0 +1,26 @@
+Date,File,Method,Time (s),Clarity Gain
+2026-10-20 23:53:41,WhatsApp Image 2026-10-14 at 00.48.49 (2).jpeg,Advanced Baseline (Guided DCP),0.1,+0%
+2026-10-20 23:53:53,WhatsApp Image 2026-10-14 at 00.48.49.jpeg,Advanced Baseline (Guided DCP),0.06,+0%
+2026-10-20 23:55:18,WhatsApp Image 2026-10-14 at 01.34.14.jpeg,Advanced Baseline (Guided DCP),0.1,+0%
+2026-10-20 23:58:14,WhatsApp Image 2026-10-14 at 00.48.49 (1).jpeg,Advanced Baseline (Guided DCP),0.03,+4.8%
+2026-10-21 00:16:57,WhatsApp Image 2026-10-14 at 01.34.14.jpeg,Advanced Baseline (Guided DCP),0.15,+0%
+2026-10-21 00:17:35,WhatsApp Image 2026-10-14 at 01.34.14 (1).jpeg,Advanced Baseline (Guided DCP),0.1,+0%
+2026-10-21 00:33:16,WhatsApp Image 2026-10-21 at 00.32.12.jpeg,Advanced Baseline (Guided DCP),0.44,+0%
+2026-10-21 00:33:55,WhatsApp Image 2026-10-21 at 00.32.12.jpeg,AI Deep Learning (DehazeNet),2.4,+0%
+2026-10-21 00:35:35,WhatsApp Image 2026-10-21 at 00.32.13.jpeg,AI Deep Learning (DehazeNet),2.08,+0%
+2026-10-21 00:36:04,WhatsApp Image 2026-10-21 at 00.32.12 (2).jpeg,AI Deep Learning (DehazeNet),1.66,+0%
+2026-10-21 00:36:30,WhatsApp Image 2026-10-21 at 00.32.12 (1).jpeg,AI Deep Learning (DehazeNet),1.55,+0%
+2026-10-21 00:36:48,WhatsApp Image 2026-10-21 at 00.32.12 (1).jpeg,Advanced Baseline (Guided DCP),0.38,+0%
+2026-10-31 15:32:55,WhatsApp Image 2026-10-31 at 3.29.53 PM.jpeg,Advanced Baseline (Guided DCP),0.66,+0%
+2026-10-31 15:33:15,WhatsApp Image 2026-10-31 at 3.29.53 PM.jpeg,Advanced Baseline (Guided DCP),0.4,+0%
+2026-10-31 15:33:26,WhatsApp Image 2026-10-31 at 3.29.53 PM.jpeg,Advanced Baseline (Guided DCP),0.6,+0%
+2026-10-31 15:33:43,WhatsApp Image 2026-10-31 at 3.29.53 PM.jpeg,AI Deep Learning (DehazeNet),2.53,+0%
+2026-10-31 15:34:14,WhatsApp Image 2026-10-31 at 3.29.53 PM.jpeg,Advanced Baseline (Guided DCP),0.37,+0%
+2026-10-31 15:35:30,WhatsApp Image 2026-10-31 at 3.33.44 PM.jpeg,Advanced Baseline (Guided DCP),0.57,+0%
+2026-10-31 15:35:55,WhatsApp Image 2026-10-31 at 3.33.44 PM.jpeg,AI Deep Learning (DehazeNet),2.99,+0%
+2026-10-31 19:57:59,WhatsApp Image 2026-10-31 at 3.33.44 PM.jpeg,Advanced Baseline (Guided DCP),0.83,+0%
+2026-11-08 10:30:11,WhatsApp Image 2026-10-31 at 3.29.21 PM.jpeg,Advanced Baseline (Guided DCP),0.18,+0%
+2026-11-08 10:33:19,WhatsApp Image 2026-10-31 at 3.29.10 PM.jpeg,Advanced Baseline (Guided DCP),0.03,+47.1%
+2026-11-14 13:43:10,WhatsApp Image 2026-11-14 at 1.42.09 PM.jpeg,Advanced Baseline (Guided DCP),0.1,+47.1%
+2026-11-14 14:03:45,WhatsApp Image 2026-11-14 at 1.42.10 PM.jpeg,Advanced Baseline (Guided DCP),0.2,+0%
+2026-11-14 14:11:24,WhatsApp Image 2026-11-14 at 1.42.10 PM.jpeg,AI Deep Learning (DehazeNet),1.06,+0%
